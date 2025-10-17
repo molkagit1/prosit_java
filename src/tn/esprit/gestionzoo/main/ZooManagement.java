@@ -1,7 +1,11 @@
 package tn.esprit.gestionzoo.main;//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 import tn.esprit.gestionzoo.entities.Animal;
+import tn.esprit.gestionzoo.entities.Aquatiques;
+import tn.esprit.gestionzoo.entities.Dolphin;
 import tn.esprit.gestionzoo.entities.Zoo;
+import tn.esprit.gestionzoo.entities.Terrestrial;
+import tn.esprit.gestionzoo.entities.Penguin;
 
 import java.util.Scanner;
 public class ZooManagement {
@@ -32,8 +36,8 @@ System.out.println("le zoo "+ZooName+" comporte "+nbrCages+" cages ");
         lion.setMammal(true);
         Zoo myZoo=new Zoo();
         //myZoo.nbrCages=25;
-        myZoo.city="new york";
-        myZoo.name="national park ";
+        myZoo.setCity("new york");
+        myZoo.setName("national park ");
         //apres ajout constructeur :
         Animal autreLion=new Animal("ours","winnie",4,true);
         Zoo autreZoo=new Zoo("happy land ","paris",50);
@@ -61,6 +65,28 @@ System.out.println("le zoo "+ZooName+" comporte "+nbrCages+" cages ");
         } else {
             System.out.println("Les deux zoos ont le même nombre d'animaux.");
         }
+
+//prosit 5:
+        //21/instance de chaque classe avec constructeur par deafut :
+        Aquatiques fish1=new Aquatiques();
+        Terrestrial tiger1=new Terrestrial();
+        Dolphin dol1=new Dolphin();
+        Penguin pen1=new Penguin();
+        //22/instance de chaque classe avec constructeur par  defaut :
+        Aquatiques fish= new Aquatiques("fish","nemo",5,false,"ocean");
+        Terrestrial tiger=new Terrestrial("mammals","tigger",10,true,4);
+        Dolphin dol=new Dolphin("fishes","dodo",12,true,"ocean",37);
+        Penguin pen=new Penguin("penguins","steve",3,false,"antracrtica",15);
+        //23/l'affichage :
+        System.out.println(fish);
+        System.out.println(tiger);
+        System.out.println(dol);
+        System.out.println(pen);
+        //24/method swim :
+        fish.swim();
+        dol.swim();
+        pen.swim();
+
 
 
 

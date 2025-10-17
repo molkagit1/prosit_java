@@ -5,7 +5,7 @@ public class Zoo {
     private String name;
     private String city ;
   //  int nbrCages ;
-    final int NBRCAGES=25;
+  public   final int NBRCAGES=25;
     //le compteur des animaux :
     int animalCount ;
     //le constructeur :
