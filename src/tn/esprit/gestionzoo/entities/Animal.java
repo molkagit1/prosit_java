@@ -5,6 +5,8 @@ public class Animal {
     protected String name;
     protected int age ;
     protected boolean isMammal ;
+    //instruction 25:
+    protected Aquatiques AquaticAnimals []=new Aquatiques[10];
 
     //les constructeurs :
     public Animal(){
@@ -45,6 +47,8 @@ public class Animal {
     public void setMammal(boolean isMammal) {
         this.isMammal = isMammal;
     }
+
+
 
 
 }

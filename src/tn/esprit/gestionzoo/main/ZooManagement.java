@@ -86,7 +86,22 @@ System.out.println("le zoo "+ZooName+" comporte "+nbrCages+" cages ");
         fish.swim();
         dol.swim();
         pen.swim();
-
+//prosit 6:
+        //instruction 26:
+        Aquatiques fish22=new Aquatiques("fish","dorry",1,false,"ocean ");
+        Aquatiques fish23=new Aquatiques("fishies ","deloures",2,false,"ocean " );
+        //instruction 27:
+        fish.swim();
+        dol.swim();
+        pen.swim();
+        Zoo my_zoo=new Zoo();
+        my_zoo.AddAquaticAnimal(fish22);
+        my_zoo.AddAquaticAnimal(fish23);
+        for (Aquatiques a : my_zoo.getAquaticAnimals()){
+            if (a!=null ){
+                a.swim();
+            }
+        }
 
 
 

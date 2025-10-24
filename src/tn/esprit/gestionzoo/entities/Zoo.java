@@ -8,6 +8,8 @@ public class Zoo {
   public   final int NBRCAGES=25;
     //le compteur des animaux :
     int animalCount ;
+    //instruction 25 :
+    public  Aquatiques[] AquaticAnimals=new Aquatiques[10];
     //le constructeur :
     public Zoo(){
         this.name="";
@@ -39,6 +41,9 @@ public class Zoo {
     public void  displayZoo(){
         System.out.println("la zoo "+this.name+" se situe a "+this.city+
                 "et contient "+this.NBRCAGES+" cages ");
+    }
+    public Aquatiques[]getAquaticAnimals(){
+        return AquaticAnimals;
     }
 //la modification :
     @Override
@@ -117,4 +122,30 @@ public class Zoo {
             return null;
         }
     }
+    //instruction 26:
+    public void AddAquaticAnimal(Aquatiques aquatic ){
+        for (int i=0;i<AquaticAnimals.length;i++){
+            if (AquaticAnimals[i]==null){
+                AquaticAnimals[i]=aquatic ;
+                return ;
+            }
+        }
+        System.out.println("le tableau est deja rempli");
+    }
+    //instruction 29:
+    public float maxPenguinSwimmingDepth() {
+        float maxDepth = 0;
+
+        for (Aquatiques a : getAquaticAnimals()) {
+            if (a != null && a instanceof Penguin) {
+                Penguin p = (Penguin) a;  // cast de Aquatic vers Penguin
+                if (p.getSwimmingDepth() > maxDepth) {
+                    maxDepth = p.getSwimmingDepth();
+                }
+            }
+        }
+
+        return maxDepth;
+    }
+
 }

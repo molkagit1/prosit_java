@@ -21,4 +21,6 @@ public class Penguin extends Aquatiques {
     public String toString(){
        return super.toString()+" swimming depth "+swimmingDepth;
     }
+    @Override
+    public void swim (){System.out.println("this penguin is swimming ");}
 }

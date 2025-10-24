@@ -1,7 +1,7 @@
 package tn.esprit.gestionzoo.entities;
 
-//prosit 5
-public class Aquatiques extends Animal {
+//prosit 5+instruction 28:
+public abstract  class Aquatiques extends Animal {
     public String habitat;
     //constructeur :
     public Aquatiques(){}
@@ -22,7 +22,9 @@ public class Aquatiques extends Animal {
         return super.toString()+" habitat "+habitat;
     }
     //fonction swim :
-    public void swim(){
+   /* public void swim(){
         System.out.println("This aquatic animal is swimming.");
-    }
+    }*/
+    //instruction 28:
+    public static void swim();
 }
