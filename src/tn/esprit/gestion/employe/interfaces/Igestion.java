@@ -1,4 +1,4 @@
-package tn.esprit.gestionemployes.entities;
+package tn.esprit.gestion.employe.interfaces;
 
 public interface Igestion <T>{
     public void ajouterEmploye(T t);

@@ -1,11 +1,12 @@
-package tn.esprit.gestionemployes.entities;
+package tn.esprit.gestionemploye.fonctions;
+
+
+import tn.esprit.gestion.employe.interfaces.Igestion;
+import tn.esprit.gestionemployes.entities.employes;
 
 import java.util.ArrayList;
-import java.util.List;
-import java.util.Collections;
-import java.util.Comparator;
 
-public class societeArrayList implements Igestion <employes>{
+public class societeArrayList implements Igestion<employes> {
     private list <employes> listEmp=new ArrayList<>();
     //l'ajout d'un employe :
     @Override
